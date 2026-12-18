@@ -22,17 +22,35 @@
 
 <img src="docs/screens/scene.webp" alt="G.A.T.E 플레이 화면: 장면 그림·토큰과 실시간 서술·판정 채팅" width="100%">
 
+<br><br>
+
+<img src="docs/images/live-play-demo.svg" alt="G.A.T.E 실시간 세션 플레이 데모: AI 키퍼 서술, 탐사자 행동, 서버 판정, NPC 대사와 핸드아웃 공개" width="100%">
+
+<br><br>
+
+<img src="docs/images/divider.svg" alt="" width="100%">
+
 <br>
 
 ## 이런 서비스입니다
 
-**G.A.T.E**는 설치 없이 브라우저에서 바로 모여 플레이하는 온라인 TRPG 세션 툴입니다. 키퍼는 AI에게 맡기거나, 사람이 직접 진행하면서 시나리오 정리·준비만 AI에게 맡길 수 있습니다.
+**G.A.T.E**는 설치 없이 브라우저에서 바로 하는 온라인 TRPG 세션 툴입니다. 키퍼는 AI에게 맡기거나, 사람이 직접 진행하면서 시나리오 정리·준비만 AI에게 맡깁니다.
+
+<br>
+
+<img src="docs/images/how-to-start.svg" alt="첫 판까지 4단계: 가입, 탁 열기, 친구 초대, 세션 시작" width="100%">
+
+<br><br>
+
+<img src="docs/images/ai-roles.svg" alt="역할별 AI 에이전트와 서버 규칙 엔진 검증 흐름" width="100%">
+
+<br><br>
 
 <table>
   <tr>
     <td width="33%" valign="top">
       <b>설치 없이 브라우저로</b><br><br>
-      <a href="https://gate-trpg.com">gate-trpg.com</a>에서 가입하고 탁을 열면 바로 시작할 수 있습니다. 친구들은 초대 링크나 코드로 들어옵니다.
+      <a href="https://gate-trpg.com">gate-trpg.com</a>에서 가입하고 탁을 열면 바로 시작합니다. 친구들은 초대 링크나 코드로 들어옵니다.
     </td>
     <td width="33%" valign="top">
       <b>판정과 상태는 서버가 정합니다</b><br><br>
@@ -40,10 +58,14 @@
     </td>
     <td width="33%" valign="top">
       <b>AI는 방 주인의 키로 돕니다</b><br><br>
-      <b>OpenRouter · OpenAI · Anthropic · Google AI Studio · OpenCode</b> 키로 AI 키퍼, NPC, 도우미, 시나리오 정리, 그림 생성까지 씁니다.
+      <b>OpenRouter · OpenAI · Anthropic · Google AI Studio · OpenCode</b> 키로 키퍼, NPC, 도우미, 시나리오 정리, 그림 생성까지 씁니다.
     </td>
   </tr>
 </table>
+
+<br>
+
+<img src="docs/images/divider.svg" alt="" width="100%">
 
 <br>
 
@@ -78,6 +100,10 @@
 
 <br>
 
+<img src="docs/images/divider.svg" alt="" width="100%">
+
+<br>
+
 ## 지원 룰셋
 
 아래 룰셋의 판정 공식, 수치 계산, 시트 구조와 전용 다크 테마를 지원합니다.
@@ -104,6 +130,12 @@
 | **후원 · 이용** | 서비스 운영은 페어리(국내 결제)·Ko-fi(해외 결제) 후원과 프로모션 코드로 유지되며, 로그인 기기·보안 기록 관리 제공 |
 
 <br>
+
+<a href="https://gate-trpg.com">
+  <img src="docs/images/footer-cta.svg" alt="오늘 밤, 한 판 열어 보세요 — gate-trpg.com 바로가기" width="100%">
+</a>
+
+<br><br>
 
 ## 버그 제보·제안
 

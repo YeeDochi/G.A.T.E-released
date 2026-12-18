@@ -1,68 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" role="img" aria-label="G.A.T.E — Game-master Agent Tabletop Environment">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 224" role="img" aria-label="G.A.T.E — Game-master Agent Tabletop Environment">
   <defs>
     <style>
       .sans { font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes pulseRing {
+        0% { r: 3.5px; opacity: 0.85; }
+        70% { r: 9px; opacity: 0; }
+        100% { r: 9px; opacity: 0; }
+      }
+      @keyframes shimmer {
+        0% { transform: translateX(-220px); opacity: 0; }
+        25% { opacity: 0.9; }
+        75% { opacity: 0.9; }
+        100% { transform: translateX(220px); opacity: 0; }
+      }
+      @keyframes archBreath {
+        0%, 100% { opacity: 0.16; }
+        50% { opacity: 0.34; }
+      }
+      .pulse-ring { animation: pulseRing 2.4s cubic-bezier(0.2, 0.7, 0.3, 1) infinite; }
+      .shimmer-bar { animation: shimmer 4.2s ease-in-out infinite; }
+      .arch-glow { animation: archBreath 5s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-ring, .shimmer-bar, .arch-glow { animation: none; }
+      }
     </style>
     <radialGradient id="glow" cx="50%" cy="35%" r="58%">
-      <stop offset="0%" stop-color="#d4b277" stop-opacity="0.16"/>
+      <stop offset="0%" stop-color="#d4b277" stop-opacity="0.17"/>
       <stop offset="55%" stop-color="#d4b277" stop-opacity="0.04"/>
       <stop offset="100%" stop-color="#0c0c0d" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#d4b277" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#d4b277" stop-opacity="0.7"/>
+      <stop offset="25%" stop-color="#d4b277" stop-opacity="0.65"/>
       <stop offset="50%" stop-color="#f3d9a4" stop-opacity="1"/>
-      <stop offset="75%" stop-color="#d4b277" stop-opacity="0.7"/>
+      <stop offset="75%" stop-color="#d4b277" stop-opacity="0.65"/>
       <stop offset="100%" stop-color="#d4b277" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff4d6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff4d6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#fff4d6" stop-opacity="0"/>
     </linearGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
     </pattern>
+    <clipPath id="lineClip">
+      <rect x="290" y="120" width="380" height="5"/>
+    </clipPath>
   </defs>
 
   <!-- Base Dark Card -->
-  <rect x="2" y="2" width="956" height="216" rx="16" fill="#0c0c0d" stroke="#252528" stroke-width="1.5"/>
-  <rect x="2" y="2" width="956" height="216" rx="16" fill="url(#grid)"/>
-  <rect x="2" y="2" width="956" height="216" rx="16" fill="url(#glow)"/>
+  <rect x="2" y="2" width="956" height="220" rx="16" fill="#0c0c0d" stroke="#252528" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="220" rx="16" fill="url(#grid)"/>
+  <rect x="2" y="2" width="956" height="220" rx="16" fill="url(#glow)"/>
 
   <!-- Subtle Geometric Gate Arch Motif (Left & Right) -->
-  <g fill="none" stroke="#d4b277" stroke-opacity="0.18" stroke-width="1.2">
-    <path d="M 76 196 L 76 96 A 54 54 0 0 1 184 96 L 184 196"/>
-    <path d="M 92 196 L 92 100 A 38 38 0 0 1 168 100 L 168 196" stroke-opacity="0.1"/>
-    <line x1="60" y1="196" x2="200" y2="196"/>
-    <circle cx="130" cy="72" r="3" fill="#d4b277" fill-opacity="0.35"/>
+  <g fill="none" stroke="#d4b277" stroke-width="1.2" class="arch-glow">
+    <path d="M 76 198 L 76 98 A 54 54 0 0 1 184 98 L 184 198"/>
+    <path d="M 92 198 L 92 102 A 38 38 0 0 1 168 102 L 168 198" stroke-opacity="0.55"/>
+    <line x1="60" y1="198" x2="200" y2="198"/>
+    <circle cx="130" cy="74" r="3" fill="#d4b277"/>
 
-    <path d="M 776 196 L 776 96 A 54 54 0 0 1 884 96 L 884 196"/>
-    <path d="M 792 196 L 792 100 A 38 38 0 0 1 868 100 L 868 196" stroke-opacity="0.1"/>
-    <line x1="760" y1="196" x2="900" y2="196"/>
-    <circle cx="830" cy="72" r="3" fill="#d4b277" fill-opacity="0.35"/>
+    <path d="M 776 198 L 776 98 A 54 54 0 0 1 884 98 L 884 198"/>
+    <path d="M 792 198 L 792 102 A 38 38 0 0 1 868 102 L 868 198" stroke-opacity="0.55"/>
+    <line x1="760" y1="198" x2="900" y2="198"/>
+    <circle cx="830" cy="74" r="3" fill="#d4b277"/>
   </g>
 
   <!-- Corner Brackets -->
   <g fill="none" stroke="#d4b277" stroke-opacity="0.45" stroke-width="1.4" stroke-linecap="round">
     <path d="M 22 36 L 22 22 L 36 22"/>
     <path d="M 938 36 L 938 22 L 924 22"/>
-    <path d="M 22 184 L 22 198 L 36 198"/>
-    <path d="M 938 184 L 938 198 L 924 198"/>
+    <path d="M 22 188 L 22 202 L 36 202"/>
+    <path d="M 938 188 L 938 202 L 924 202"/>
   </g>
 
-  <!-- Top Pill Tag -->
+  <!-- Top Pill Tag with Live Pulse -->
   <rect x="372" y="28" width="216" height="24" rx="12" fill="#18181b" stroke="#333338" stroke-width="1"/>
+  <circle cx="388" cy="40" r="3.5" fill="none" stroke="#4ade80" stroke-width="1.4" class="pulse-ring"/>
   <circle cx="388" cy="40" r="3.5" fill="#4ade80"/>
   <text x="486" y="44" text-anchor="middle" class="mono" font-size="11" fill="#d4b277" letter-spacing="1.2">LIVE · GATE-TRPG.COM</text>
 
   <!-- Main Wordmark -->
   <text x="480" y="106" text-anchor="middle" class="sans" font-size="52" font-weight="800" fill="#ededee" letter-spacing="12">G.A.T.E</text>
 
-  <!-- Gold Divider -->
+  <!-- Gold Divider + Shimmer -->
   <rect x="290" y="122" width="380" height="1.5" fill="url(#goldLine)"/>
+  <g clip-path="url(#lineClip)">
+    <rect x="440" y="121" width="80" height="3.5" fill="url(#shimmerGrad)" class="shimmer-bar"/>
+  </g>
 
   <!-- Subtitle -->
-  <text x="480" y="148" text-anchor="middle" class="mono" font-size="12.5" fill="#d4b277" letter-spacing="2.6">GAME-MASTER AGENT TABLETOP ENVIRONMENT</text>
+  <text x="480" y="150" text-anchor="middle" class="mono" font-size="12.5" fill="#d4b277" letter-spacing="2.6">GAME-MASTER AGENT TABLETOP ENVIRONMENT</text>
 
   <!-- Korean Tagline -->
-  <text x="480" y="180" text-anchor="middle" class="sans" font-size="14" font-weight="500" fill="#a1a1a8">
+  <text x="480" y="182" text-anchor="middle" class="sans" font-size="14" font-weight="500" fill="#a1a1a8">
     브라우저에서 바로 하는 온라인 TRPG · 키퍼는 AI에게 맡기거나 사람이 직접 진행합니다
   </text>
 </svg>

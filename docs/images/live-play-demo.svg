@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 368" role="img" aria-label="G.A.T.E 실시간 세션 플레이 데모: AI 키퍼 서술, 탐사자 행동, 서버 판정, NPC 대사와 핸드아웃 공개">
+  <defs>
+    <style>
+      .sans { font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes step1 {
+        0%, 4% { opacity: 0; transform: translateY(6px); }
+        10%, 92% { opacity: 1; transform: translateY(0); }
+        98%, 100% { opacity: 0; transform: translateY(0); }
+      }
+      @keyframes step2 {
+        0%, 22% { opacity: 0; transform: translateY(6px); }
+        28%, 92% { opacity: 1; transform: translateY(0); }
+        98%, 100% { opacity: 0; transform: translateY(0); }
+      }
+      @keyframes step3 {
+        0%, 42% { opacity: 0; transform: translateY(6px); }
+        48%, 92% { opacity: 1; transform: translateY(0); }
+        98%, 100% { opacity: 0; transform: translateY(0); }
+      }
+      @keyframes step4 {
+        0%, 64% { opacity: 0; transform: translateY(6px); }
+        70%, 92% { opacity: 1; transform: translateY(0); }
+        98%, 100% { opacity: 0; transform: translateY(0); }
+      }
+      @keyframes liveDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .s1 { animation: step1 11s ease-out infinite; }
+      .s2 { animation: step2 11s ease-out infinite; }
+      .s3 { animation: step3 11s ease-out infinite; }
+      .s4 { animation: step4 11s ease-out infinite; }
+      .dot { animation: liveDot 1.8s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .s1, .s2, .s3, .s4, .dot { animation: none; opacity: 1; transform: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- App Window Frame -->
+  <rect x="2" y="2" width="956" height="364" rx="14" fill="#0c0c0d" stroke="#28282e" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <path d="M 2 16 A 14 14 0 0 1 16 2 L 944 2 A 14 14 0 0 1 958 16 L 958 46 L 2 46 Z" fill="#131316"/>
+  <line x1="2" y1="46" x2="958" y2="46" stroke="#25252a" stroke-width="1"/>
+  <circle cx="24" cy="24" r="4.5" fill="#4ade80" class="dot"/>
+  <text x="38" y="28" class="sans" font-size="13" font-weight="700" fill="#ededee">안개 낀 항구 · 장면 2: 북쪽 등대</text>
+  <rect x="706" y="13" width="114" height="22" rx="6" fill="#1b1826" stroke="#5b3ea8" stroke-width="1"/>
+  <text x="763" y="28" text-anchor="middle" class="mono" font-size="10" fill="#d8b4fe">AI 키퍼 · 실행 중</text>
+  <rect x="828" y="13" width="112" height="22" rx="6" fill="#18181c" stroke="#33333a" stroke-width="1"/>
+  <text x="884" y="28" text-anchor="middle" class="mono" font-size="10" fill="#d4b277">CoC 7판 · LIVE</text>
+
+  <!-- Step 1: AI Keeper Narration -->
+  <g class="s1">
+    <rect x="26" y="62" width="908" height="62" rx="9" fill="#141311" stroke="#383022" stroke-width="1.2"/>
+    <rect x="26" y="62" width="4" height="62" rx="2" fill="#d4b277"/>
+    <text x="46" y="83" class="sans" font-size="11.5" font-weight="700" fill="#d4b277">AI 키퍼 (Master) · 서술</text>
+    <text x="46" y="106" class="sans" font-size="13" fill="#ededee">바닷바람과 함께 짙은 안개가 등대 입구까지 밀려옵니다. 낡은 나무문 틈 사이로 희미한 등불 빛이 흔들립니다.</text>
+  </g>
+
+  <!-- Step 2: Player Action -->
+  <g class="s2">
+    <rect x="26" y="136" width="540" height="54" rx="9" fill="#16161b" stroke="#2d2d35" stroke-width="1.1"/>
+    <circle cx="50" cy="163" r="14" fill="#1d283a" stroke="#60a5fa" stroke-width="1.2"/>
+    <text x="50" y="167" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#93c5fd">하린</text>
+    <text x="76" y="156" class="sans" font-size="11.5" font-weight="700" fill="#93c5fd">윤하린 · 탐사자</text>
+    <text x="76" y="177" class="sans" font-size="12.5" fill="#e4e4e7">"손전등을 끄고 조용히 문 틈으로 안쪽을 살펴봅니다."</text>
+  </g>
+
+  <!-- Step 3: Deterministic Server Roll Card -->
+  <g class="s3">
+    <rect x="26" y="202" width="908" height="64" rx="9" fill="#0f1c16" stroke="#2e7d5b" stroke-width="1.3"/>
+    <rect x="26" y="202" width="4" height="64" rx="2" fill="#4ade80"/>
+    <text x="46" y="224" class="mono" font-size="11" font-weight="700" fill="#86efac">SERVER GAME ENGINE · 판정 기록</text>
+    <text x="46" y="248" class="sans" font-size="13.5" font-weight="700" fill="#f4f4f5">윤하린 — 관찰력 (Spot Hidden) 판정</text>
+    <rect x="614" y="216" width="130" height="36" rx="7" fill="#13291f" stroke="#34d399" stroke-width="1.1"/>
+    <text x="679" y="239" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#4ade80">1D100 → 23</text>
+    <rect x="756" y="216" width="160" height="36" rx="7" fill="#1b3a2b" stroke="#4ade80" stroke-width="1.1"/>
+    <text x="836" y="239" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#bbf7d0">어려운 성공 (목표 65)</text>
+  </g>
+
+  <!-- Step 4: NPC Dialogue + Auto Handout -->
+  <g class="s4">
+    <rect x="26" y="278" width="484" height="68" rx="9" fill="#191424" stroke="#6d4fc2" stroke-width="1.2"/>
+    <circle cx="52" cy="312" r="15" fill="#261d3a" stroke="#c084fc" stroke-width="1.2"/>
+    <text x="52" y="316" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#e9d5ff">NPC</text>
+    <text x="78" y="302" class="sans" font-size="11.5" font-weight="700" fill="#d8b4fe">등대지기 노인 · NPC (전용 기억)</text>
+    <text x="78" y="325" class="sans" font-size="12.5" fill="#f4f4f5">"…거기 문 밖에 누구시오? 이 시간엔 배가 안 닿는데."</text>
+
+    <rect x="526" y="278" width="408" height="68" rx="9" fill="#191610" stroke="#8c6d3b" stroke-width="1.2"/>
+    <text x="546" y="302" class="mono" font-size="10.5" font-weight="700" fill="#d4b277">HANDOUT · 조건 충족 자동 공개</text>
+    <text x="546" y="325" class="sans" font-size="12.5" font-weight="600" fill="#f3d9a4">「젖은 항해 일지 조각」이 자료함에 도착했습니다</text>
+  </g>
+</svg>

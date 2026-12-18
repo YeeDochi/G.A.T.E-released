@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 272" role="img" aria-label="G.A.T.E AI 역할 분리와 서버 규칙 검증 구조">
+  <defs>
+    <style>
+      .sans { font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes flowDash {
+        to { stroke-dashoffset: -18; }
+      }
+      .flow-purple { fill: none; stroke: #a78bfa; stroke-width: 1.6; stroke-dasharray: 5 4; stroke-linecap: round; animation: flowDash 1.6s linear infinite; }
+      .flow-green { fill: none; stroke: #4ade80; stroke-width: 1.6; stroke-dasharray: 5 4; stroke-linecap: round; animation: flowDash 1.6s linear infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .flow-purple, .flow-green { animation: none; }
+      }
+    </style>
+    <marker id="mPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="mGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <rect x="2" y="2" width="956" height="268" rx="14" fill="#0c0c0d" stroke="#252528" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <circle cx="24" cy="26" r="3.8" fill="#c084fc"/>
+  <text x="36" y="30" class="sans" font-size="13" font-weight="700" fill="#ededee">AI는 제안하고, 서버가 검증합니다</text>
+  <text x="262" y="30" class="sans" font-size="11.5" fill="#8e8e98">역할마다 볼 수 있는 비밀과 기억이 다릅니다</text>
+
+  <!-- LEFT: AI Roles -->
+  <rect x="22" y="48" width="290" height="202" rx="12" fill="#151221" stroke="#5b3ea8" stroke-width="1.3"/>
+  <text x="38" y="72" class="sans" font-size="12.5" font-weight="700" fill="#e9d5ff">역할별 AI 에이전트</text>
+
+  <rect x="36" y="84" width="262" height="34" rx="7" fill="#1e1831" stroke="#6d4fc2" stroke-width="1"/>
+  <text x="48" y="105" class="sans" font-size="12" font-weight="700" fill="#f4f4f5">Master</text>
+  <text x="104" y="105" class="sans" font-size="11" fill="#c4b5fd">장면 진행 · 서술 · 판정 요청</text>
+
+  <rect x="36" y="124" width="262" height="34" rx="7" fill="#1e1831" stroke="#6d4fc2" stroke-width="1"/>
+  <text x="48" y="145" class="sans" font-size="12" font-weight="700" fill="#f4f4f5">NPC</text>
+  <text x="104" y="145" class="sans" font-size="11" fill="#c4b5fd">자기 기억과 비밀만 아는 연기</text>
+
+  <rect x="36" y="164" width="262" height="34" rx="7" fill="#1e1831" stroke="#6d4fc2" stroke-width="1"/>
+  <text x="48" y="185" class="sans" font-size="12" font-weight="700" fill="#f4f4f5">도우미</text>
+  <text x="104" y="185" class="sans" font-size="11" fill="#c4b5fd">캐릭터 생성 · 시트 작성 보조</text>
+
+  <rect x="36" y="204" width="262" height="34" rx="7" fill="#1e1831" stroke="#6d4fc2" stroke-width="1"/>
+  <text x="48" y="225" class="sans" font-size="12" font-weight="700" fill="#f4f4f5">AI 플레이어</text>
+  <text x="122" y="225" class="sans" font-size="11" fill="#c4b5fd">1인·소규모 탁 동료 참여</text>
+
+  <!-- Arrow Left -> Center -->
+  <path d="M 314 149 L 366 149" class="flow-purple" marker-end="url(#mPurple)"/>
+  <rect x="311" y="121" width="58" height="19" rx="4" fill="#0c0c0d" stroke="#4c3585" stroke-width="1"/>
+  <text x="340" y="134" text-anchor="middle" class="sans" font-size="9.8" font-weight="600" fill="#d8b4fe">명령 제안</text>
+
+  <!-- CENTER: Server Rules Engine -->
+  <rect x="370" y="48" width="266" height="202" rx="12" fill="#101826" stroke="#3b66a8" stroke-width="1.4"/>
+  <circle cx="388" cy="68" r="3.8" fill="#60a5fa"/>
+  <text x="400" y="72" class="sans" font-size="12.5" font-weight="700" fill="#dbeafe">G.A.T.E 서버 규칙 엔진</text>
+
+  <rect x="386" y="86" width="234" height="44" rx="8" fill="#162033" stroke="#3b66a8" stroke-width="1"/>
+  <text x="503" y="105" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#f4f4f5">결정론적 룰셋 판정</text>
+  <text x="503" y="121" text-anchor="middle" class="sans" font-size="10.8" fill="#93c5fd">주사위 · HP/SAN · 전투 · 상태 이상</text>
+
+  <rect x="386" y="140" width="234" height="44" rx="8" fill="#162033" stroke="#3b66a8" stroke-width="1"/>
+  <text x="503" y="159" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#f4f4f5">권한 · 공개 범위 필터</text>
+  <text x="503" y="175" text-anchor="middle" class="sans" font-size="10.8" fill="#93c5fd">비공개 판정 · 귓속말 · 비밀 노트 격리</text>
+
+  <rect x="386" y="194" width="234" height="42" rx="8" fill="#0f1c17" stroke="#2e7d5b" stroke-width="1.1"/>
+  <text x="503" y="213" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#86efac">검증된 결과만 DB에 기록</text>
+  <text x="503" y="229" text-anchor="middle" class="mono" font-size="9.5" fill="#4ade80">PostgreSQL 이벤트 로그</text>
+
+  <!-- Arrow Center -> Right -->
+  <path d="M 638 149 L 690 149" class="flow-green" marker-end="url(#mGreen)"/>
+  <rect x="632" y="121" width="64" height="19" rx="4" fill="#0c0c0d" stroke="#2e7d5b" stroke-width="1"/>
+  <text x="664" y="134" text-anchor="middle" class="sans" font-size="9.8" font-weight="600" fill="#86efac">실시간 전달</text>
+
+  <!-- RIGHT: Players -->
+  <rect x="694" y="48" width="244" height="202" rx="12" fill="#151518" stroke="#785e32" stroke-width="1.3"/>
+  <circle cx="712" cy="68" r="3.8" fill="#d4b277"/>
+  <text x="724" y="72" class="sans" font-size="12.5" font-weight="700" fill="#f3d9a4">플레이어 · 사람 키퍼</text>
+
+  <rect x="710" y="88" width="212" height="44" rx="8" fill="#1c1b18" stroke="#453a26" stroke-width="1"/>
+  <text x="816" y="107" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#f4f4f5">보드 · 장면 그림 · 토큰</text>
+  <text x="816" y="123" text-anchor="middle" class="sans" font-size="10.8" fill="#a1a1a8">공개된 장면과 핸드아웃만 표시</text>
+
+  <rect x="710" y="142" width="212" height="44" rx="8" fill="#1c1b18" stroke="#453a26" stroke-width="1"/>
+  <text x="816" y="161" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#f4f4f5">실시간 채팅 · 3D 주사위</text>
+  <text x="816" y="177" text-anchor="middle" class="sans" font-size="10.8" fill="#a1a1a8">서술·대화·판정이 즉시 반영</text>
+
+  <rect x="710" y="196" width="212" height="40" rx="8" fill="#1c1b18" stroke="#453a26" stroke-width="1"/>
+  <text x="816" y="214" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#d4b277">자동 동기화 캐릭터 시트</text>
+  <text x="816" y="229" text-anchor="middle" class="sans" font-size="10.5" fill="#a1a1a8">HP · MP · SAN 실시간 갱신</text>
+</svg>
