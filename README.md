@@ -131,6 +131,32 @@
 
 <br>
 
+<img src="docs/images/divider.svg" alt="" width="100%">
+
+<br>
+
+## 에이전트 하네스
+
+모델 메모리에 다 넣어두면 비밀을 흘리고, 안 챙겨주면 앞내용을 까먹습니다. **G.A.T.E**는 비밀·기억·트리거·규칙을 서버 하네스로 통제합니다.
+
+<br>
+
+<img src="docs/images/harness-01-secret.svg" alt="하네스 1: NPC 비밀 잠금과 조건부 해제 메커니즘" width="100%">
+
+<br><br>
+
+<img src="docs/images/harness-02-memory.svg" alt="하네스 2: 계층형 기억과 유휴 자동 요약 순환 메커니즘" width="100%">
+
+<br><br>
+
+<img src="docs/images/harness-03-triggers.svg" alt="하네스 3: 시나리오 조건 트리거와 서버 자동 발동 메커니즘" width="100%">
+
+<br><br>
+
+<img src="docs/images/harness-04-rules.svg" alt="하네스 4: 규칙 검증과 결정론적 상태 커밋 메커니즘" width="100%">
+
+<br>
+
 <a href="https://gate-trpg.com">
   <img src="docs/images/footer-cta.svg" alt="오늘 밤, 한 판 열어 보세요 — gate-trpg.com 바로가기" width="100%">
 </a>

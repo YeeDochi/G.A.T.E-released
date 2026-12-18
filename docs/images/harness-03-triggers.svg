@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-label="하네스 3: 시나리오 조건 트리거와 서버 자동 발동 메커니즘">
+  <defs>
+    <style>
+      .sans { font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes flowDash { to { stroke-dashoffset: -18; } }
+      .flow-cyan { fill: none; stroke: #38bdf8; stroke-width: 1.8; stroke-dasharray: 5 4; stroke-linecap: round; animation: flowDash 1.6s linear infinite; }
+      .flow-teal { fill: none; stroke: #2dd4bf; stroke-width: 1.8; stroke-dasharray: 5 4; stroke-linecap: round; animation: flowDash 1.6s linear infinite; }
+      @media (prefers-reduced-motion: reduce) { .flow-cyan, .flow-teal { animation: none; } }
+    </style>
+    <marker id="mCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="mTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2dd4bf"/>
+    </marker>
+  </defs>
+
+  <rect x="2" y="2" width="956" height="296" rx="14" fill="#0c0c0d" stroke="#252528" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <circle cx="24" cy="26" r="3.8" fill="#38bdf8"/>
+  <text x="36" y="30" class="mono" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="1">03 · STORY TRIGGERS</text>
+  <text x="192" y="30" class="sans" font-size="13.5" font-weight="700" fill="#f4f4f5">조건 트리거 — AI가 까먹어도 거쳐야 할 이벤트는 서버가 발동합니다</text>
+  <line x1="20" y1="46" x2="940" y2="46" stroke="#1e1e22" stroke-width="1"/>
+
+  <!-- Left: Condition Gate (AND / OR visual) -->
+  <rect x="24" y="66" width="286" height="178" rx="10" fill="#131316" stroke="#2b2b33"/>
+  <text x="40" y="90" class="sans" font-size="12" font-weight="700" fill="#f4f4f5">거쳐야 할 조건 (all / any 조합)</text>
+
+  <rect x="38" y="104" width="124" height="34" rx="6" fill="#181a20" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="100" y="125" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#38bdf8">장면 · 장소 도달</text>
+
+  <rect x="172" y="104" width="124" height="34" rx="6" fill="#181a20" stroke="#2dd4bf" stroke-opacity="0.4"/>
+  <text x="234" y="125" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#2dd4bf">기능 판정 성공</text>
+
+  <rect x="38" y="148" width="124" height="34" rx="6" fill="#181a20" stroke="#d4b277" stroke-opacity="0.4"/>
+  <text x="100" y="169" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#d4b277">스토리 플래그</text>
+
+  <rect x="172" y="148" width="124" height="34" rx="6" fill="#181a20" stroke="#c084fc" stroke-opacity="0.4"/>
+  <text x="234" y="169" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#c084fc">수치 · 시간 조건</text>
+
+  <text x="40" y="208" class="sans" font-size="10.5" fill="#a1a1aa">예: <tspan fill="#e4e4e7">"서재 진입"</tspan> AND <tspan fill="#e4e4e7">"관찰력 성공"</tspan></text>
+  <text x="40" y="226" class="sans" font-size="10" fill="#71717a">또는 "남은 시간 ≤ 10분"</text>
+
+  <line x1="312" y1="155" x2="352" y2="155" class="flow-cyan" marker-end="url(#mCyan)"/>
+
+  <!-- Center: Server Checkpoint Evaluator -->
+  <rect x="356" y="66" width="248" height="178" rx="10" fill="#10181d" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.4"/>
+  <text x="480" y="94" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#38bdf8">SERVER TRIGGER RUNNER</text>
+  <text x="480" y="118" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#f4f4f5">이벤트 로그 자동 감시</text>
+
+  <rect x="374" y="134" width="212" height="42" rx="6" fill="#14222b" stroke="#284354"/>
+  <text x="480" y="152" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#e4e4e7">소비자 체크포인트 추적</text>
+  <text x="480" y="168" text-anchor="middle" class="sans" font-size="10" fill="#a1a1aa">서버 재시작에도 누락 0</text>
+
+  <rect x="374" y="186" width="212" height="42" rx="6" fill="#14222b" stroke="#284354"/>
+  <text x="480" y="204" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#2dd4bf">조건 충족 즉시 1회 발동</text>
+  <text x="480" y="220" text-anchor="middle" class="sans" font-size="10" fill="#a1a1aa">AI 개입 없이 시스템 직접 실행</text>
+
+  <line x1="606" y1="155" x2="646" y2="155" class="flow-teal" marker-end="url(#mTeal)"/>
+
+  <!-- Right: Outcomes -->
+  <rect x="650" y="66" width="286" height="178" rx="10" fill="#131316" stroke="#2b2b33"/>
+  <text x="666" y="90" class="sans" font-size="12" font-weight="700" fill="#f4f4f5">자동 실행 결과</text>
+
+  <rect x="664" y="104" width="258" height="38" rx="6" fill="#16211f" stroke="#2dd4bf" stroke-opacity="0.4"/>
+  <text x="676" y="121" class="sans" font-size="11.5" font-weight="700" fill="#2dd4bf">핸드아웃 · 단말 자동 공개</text>
+  <text x="676" y="136" class="sans" font-size="10" fill="#a1a1aa">발동자 · 해당 파티 · 전체 대상 지정</text>
+
+  <rect x="664" y="148" width="258" height="38" rx="6" fill="#151c22" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="676" y="165" class="sans" font-size="11.5" font-weight="700" fill="#38bdf8">보드 알림 · 목표 · 카운트다운</text>
+  <text x="676" y="180" class="sans" font-size="10" fill="#a1a1aa">조건에 따라 자동 표시 및 숨김</text>
+
+  <rect x="664" y="192" width="258" height="38" rx="6" fill="#1a1712" stroke="#d4b277" stroke-opacity="0.4"/>
+  <text x="676" y="209" class="sans" font-size="11.5" font-weight="700" fill="#d4b277">장면별 NPC 등장 보류 (cast)</text>
+  <text x="676" y="224" class="sans" font-size="10" fill="#a1a1aa">아직 나올 장면이 아니면 보드에 세우지 않음</text>
+
+  <!-- Footer -->
+  <rect x="24" y="256" width="912" height="26" rx="6" fill="#141417"/>
+  <text x="480" y="273" text-anchor="middle" class="sans" font-size="10.5" fill="#a1a1aa">
+    필수 단서 공개와 시간 제한 연출을 AI 기억력에 맡기지 않고, 서버가 조건대로 정확히 실행합니다.
+  </text>
+</svg>

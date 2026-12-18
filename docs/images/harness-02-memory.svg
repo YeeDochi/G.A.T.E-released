@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" role="img" aria-label="하네스 2: 계층형 기억과 유휴 자동 요약 순환 메커니즘">
+  <defs>
+    <style>
+      .sans { font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes flowDash { to { stroke-dashoffset: -18; } }
+      .flow-gold { fill: none; stroke: #d4b277; stroke-width: 1.8; stroke-dasharray: 5 4; stroke-linecap: round; animation: flowDash 1.6s linear infinite; }
+      .flow-blue { fill: none; stroke: #38bdf8; stroke-width: 1.8; stroke-dasharray: 5 4; stroke-linecap: round; animation: flowDash 1.6s linear infinite; }
+      @media (prefers-reduced-motion: reduce) { .flow-gold, .flow-blue { animation: none; } }
+    </style>
+    <marker id="mGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d4b277"/>
+    </marker>
+    <marker id="mBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <rect x="2" y="2" width="956" height="306" rx="14" fill="#0c0c0d" stroke="#252528" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <circle cx="24" cy="26" r="3.8" fill="#d4b277"/>
+  <text x="36" y="30" class="mono" font-size="11" font-weight="700" fill="#d4b277" letter-spacing="1">02 · LAYERED MEMORY</text>
+  <text x="200" y="30" class="sans" font-size="13.5" font-weight="700" fill="#f4f4f5">기억 저장과 복구 — 대화창이 끊겨도 서버에서 다시 조립합니다</text>
+  <line x1="20" y1="46" x2="940" y2="46" stroke="#1e1e22" stroke-width="1"/>
+
+  <!-- TOP TRACK: SAVE (Idle Auto-Summary) -->
+  <text x="28" y="72" class="mono" font-size="10.5" font-weight="700" fill="#d4b277">A. 저장 흐름 (유휴 시 자동 압축)</text>
+
+  <rect x="24" y="84" width="262" height="72" rx="9" fill="#151519" stroke="#303038"/>
+  <text x="40" y="108" class="sans" font-size="12" font-weight="700" fill="#f4f4f5">플레이 진행 · 이벤트 누적</text>
+  <text x="40" y="128" class="sans" font-size="11" fill="#a1a1aa">마지막 요약 이후 <tspan fill="#d4b277" font-weight="700">이야기 40개+</tspan></text>
+  <text x="40" y="145" class="sans" font-size="10.5" fill="#71717a">+ 탁이 30초 조용할 때 감지</text>
+
+  <line x1="288" y1="120" x2="334" y2="120" class="flow-gold" marker-end="url(#mGold)"/>
+
+  <rect x="338" y="84" width="276" height="72" rx="9" fill="#191611" stroke="#d4b277" stroke-opacity="0.55" stroke-width="1.3"/>
+  <text x="354" y="108" class="sans" font-size="12" font-weight="700" fill="#d4b277">별도 요약 턴 실행</text>
+  <text x="354" y="128" class="sans" font-size="11" fill="#e4e4e7">플레이어 차례를 막지 않고 백그라운드 요약</text>
+  <text x="354" y="145" class="sans" font-size="10.5" fill="#a1a1aa">서술·판정 없이 해당 구간만 압축</text>
+
+  <line x1="616" y1="120" x2="662" y2="120" class="flow-gold" marker-end="url(#mGold)"/>
+
+  <rect x="666" y="84" width="270" height="72" rx="9" fill="#141418" stroke="#34343e"/>
+  <text x="682" y="108" class="sans" font-size="12" font-weight="700" fill="#f4f4f5">PostgreSQL 영구 기록</text>
+  <text x="682" y="128" class="mono" font-size="10.5" fill="#d4b277">memory.summarized (gm_secret)</text>
+  <text x="682" y="145" class="sans" font-size="10.5" fill="#71717a">플레이어·NPC에게는 비공개</text>
+
+  <!-- BOTTOM TRACK: RESTORE (Briefing Injection) -->
+  <text x="28" y="186" class="mono" font-size="10.5" font-weight="700" fill="#38bdf8">B. 복구 흐름 (장면 전환 · 재시작 · 다음 주 재개)</text>
+
+  <rect x="24" y="198" width="262" height="76" rx="9" fill="#141418" stroke="#34343e"/>
+  <text x="40" y="220" class="sans" font-size="12" font-weight="700" fill="#f4f4f5">서버 영구 기억 재료</text>
+  <text x="40" y="240" class="sans" font-size="11" fill="#e4e4e7">• 최근 세션 요약 5개 + 이후 기록</text>
+  <text x="40" y="258" class="sans" font-size="11" fill="#a1a1aa">• 키퍼 메모 10개 + 지금 상태 투영</text>
+
+  <line x1="288" y1="236" x2="334" y2="236" class="flow-blue" marker-end="url(#mBlue)"/>
+
+  <rect x="338" y="198" width="276" height="76" rx="9" fill="#10181d" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.3"/>
+  <text x="354" y="220" class="sans" font-size="12" font-weight="700" fill="#38bdf8">러너가 첫 차례에 자동 조립</text>
+  <text x="354" y="240" class="sans" font-size="11" fill="#e4e4e7">[탁 상황]: 지금 장면·위치·등장 NPC·플래그</text>
+  <text x="354" y="258" class="sans" font-size="10.5" fill="#a1a1aa">장면이 바뀔 때마다 투영에서 새로 읽음</text>
+
+  <line x1="616" y1="236" x2="662" y2="236" class="flow-blue" marker-end="url(#mBlue)"/>
+
+  <rect x="666" y="198" width="270" height="76" rx="9" fill="#151519" stroke="#303038"/>
+  <text x="682" y="220" class="sans" font-size="12" font-weight="700" fill="#f4f4f5">새 AI 모델 메모리에 주입</text>
+  <text x="682" y="240" class="sans" font-size="11" fill="#e4e4e7">대화창이 초기화돼도 끊김 없이 이어감</text>
+  <text x="682" y="258" class="sans" font-size="10.5" fill="#71717a">수백 턴 · 장기 캠페인에서도 설정 유지</text>
+</svg>
