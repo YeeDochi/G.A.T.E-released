@@ -1,66 +1,123 @@
 <div align="center">
 
-<img src="docs/brand/coc7.webp" alt="G.A.T.E" width="160">
+<a href="https://gate-trpg.com">
+  <img src="docs/images/hero-banner.svg" alt="G.A.T.E — Game-master Agent Tabletop Environment" width="100%">
+</a>
 
-# G.A.T.E
+<p><a href="https://gate-trpg.com"><img src="https://img.shields.io/badge/PLAY_NOW-gate--trpg.com-d4b277?style=for-the-badge&labelColor=131315" alt="" height="30"></a></p>
 
-**Game-master Agent Tabletop Environment**
+<p><a href="https://gate-trpg.com/help.html"><img src="https://img.shields.io/badge/HELP-사용법_보기-ededee?style=for-the-badge&labelColor=18181b" alt="" height="26"></a>&nbsp;&nbsp;<a href="../../issues/new/choose"><img src="https://img.shields.io/badge/ISSUES-버그_제보_·_제안-a1a1a8?style=for-the-badge&labelColor=18181b" alt="" height="26"></a></p>
 
-친구들과 브라우저로 모이는 TRPG 탁. AI 키퍼가 진행을 돕습니다.
+<p><img src="docs/brand/coc7.webp" alt="" width="42">&nbsp;&nbsp;<img src="docs/brand/dnd5e.webp" alt="" width="42">&nbsp;&nbsp;<img src="docs/brand/shinobigami.webp" alt="" width="42">&nbsp;&nbsp;<img src="docs/brand/insane.webp" alt="" width="42">&nbsp;&nbsp;<img src="docs/brand/paranoia.webp" alt="" width="42"></p>
 
-### [▶ gate-trpg.com 에서 시작하기](https://gate-trpg.com)
+<p><img src="https://img.shields.io/badge/Web_·_PWA-설치_없이_바로_플레이-18181b?style=flat-square&labelColor=131315" alt="" height="22">&nbsp;<img src="https://img.shields.io/badge/AI_Keeper-5개_AI_키_제공사_지원-d4b277?style=flat-square&labelColor=18181b" alt="" height="22">&nbsp;<img src="https://img.shields.io/badge/i18n-한국어_%7C_English-34d399?style=flat-square&labelColor=18181b" alt="" height="22"></p>
 
-<img src="docs/brand/coc7.webp" alt="Call of Cthulhu 7판" width="44" title="Call of Cthulhu 7판">
-<img src="docs/brand/dnd5e.webp" alt="D&D 5판" width="44" title="D&D 5판">
-<img src="docs/brand/shinobigami.webp" alt="시노비가미" width="44" title="시노비가미">
-<img src="docs/brand/insane.webp" alt="인세인" width="44" title="인세인">
-<img src="docs/brand/paranoia.webp" alt="PARANOIA" width="44" title="PARANOIA">
+<br>
 
-<sub>Call of Cthulhu 7판 · D&D 5판 · 시노비가미 · 인세인 · PARANOIA 룰로 플레이할 수 있습니다</sub>
+<p><a href="#이런-서비스입니다"><img src="docs/images/nav/intro.svg" alt="" height="28"></a>&nbsp;<a href="#화면"><img src="docs/images/nav/screens.svg" alt="" height="28"></a>&nbsp;<a href="#지원-룰셋"><img src="docs/images/nav/rulesets.svg" alt="" height="28"></a>&nbsp;<a href="#주요-기능"><img src="docs/images/nav/features.svg" alt="" height="28"></a>&nbsp;<a href="#버그-제보제안"><img src="docs/images/nav/report.svg" alt="" height="28"></a></p>
 
 </div>
 
 <br>
 
-![플레이어가 보는 탁 화면: 항구 지도와 토큰, 오른쪽에 서술·대화·판정이 흐르는 채팅](docs/screens/table-player.png)
+<img src="docs/screens/scene.webp" alt="G.A.T.E 플레이 화면: 장면 그림·토큰과 실시간 서술·판정 채팅" width="100%">
+
+<br>
 
 ## 이런 서비스입니다
 
-- 🌐 **설치 없이 브라우저로**: 사이트에 가입하고 탁을 열면 됩니다. 친구들은 초대 코드로 들어옵니다.
-- 🎲 **AI 키퍼**: 진행(Master), 규칙 판단(Judge), NPC 연기를 AI가 나눠 맡습니다. 탁을 연 사람의 OpenRouter 키로 돕니다.
-- ⚖️ **판정은 서버가**: 주사위, HP·SAN, 전투 순서, 비공개 정보는 AI가 아니라 서버가 계산하고 기록합니다.
-- 📜 **시나리오 넣기**: 가진 시나리오를 넣으면 장면·NPC·핸드아웃으로 정리해 탁을 준비합니다.
+**G.A.T.E**는 설치 없이 브라우저에서 바로 모여 플레이하는 온라인 TRPG 세션 툴입니다. 키퍼는 AI에게 맡기거나, 사람이 직접 진행하면서 시나리오 정리·준비만 AI에게 맡길 수 있습니다.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b>설치 없이 브라우저로</b><br><br>
+      <a href="https://gate-trpg.com">gate-trpg.com</a>에서 가입하고 탁을 열면 바로 시작할 수 있습니다. 친구들은 초대 링크나 코드로 들어옵니다.
+    </td>
+    <td width="33%" valign="top">
+      <b>판정과 상태는 서버가 정합니다</b><br><br>
+      주사위, HP·SAN, 전투 순서, 비공개 정보는 AI가 아니라 서버가 계산하고 기록합니다.
+    </td>
+    <td width="33%" valign="top">
+      <b>AI는 방 주인의 키로 돕니다</b><br><br>
+      <b>OpenRouter · OpenAI · Anthropic · Google AI Studio · OpenCode</b> 키로 AI 키퍼, NPC, 도우미, 시나리오 정리, 그림 생성까지 씁니다.
+    </td>
+  </tr>
+</table>
+
+<br>
 
 ## 화면
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screens/keeper.png" alt="키퍼 화면"></td>
-    <td width="50%"><img src="docs/screens/sheet.png" alt="탐사자 시트"></td>
+    <td width="50%"><img src="docs/screens/keeper.webp" alt="키퍼 화면"></td>
+    <td width="50%"><img src="docs/screens/sheet.webp" alt="캐릭터 시트"></td>
   </tr>
   <tr>
-    <td><b>키퍼</b><br>장면 지도에서 토큰을 옮기고, 서술과 NPC 대사를 보내고, 판정을 요청합니다.</td>
-    <td><b>탐사자 시트</b><br>수치는 서버가 계산하고, HP·MP·SAN은 판정과 피해에 따라 바로 바뀝니다.</td>
+    <td><b>키퍼</b><br>장면 지도에서 토큰을 옮기고, 서술·NPC 대사·배경 음악·핸드아웃을 다루며 판정을 요청합니다.</td>
+    <td><b>캐릭터 시트</b><br>시트는 브라우저에서 직접 쓰고 수치는 서버가 계산합니다. HP·MP·SAN 막대는 판정과 피해에 따라 바로 바뀝니다.</td>
   </tr>
   <tr>
-    <td colspan="2"><img src="docs/screens/lobby.png" alt="로비"></td>
+    <td><img src="docs/screens/plan.png" alt="원문 평면도를 어두운 화면에 맞게 바꾼 보드"></td>
+    <td><img src="docs/screens/scene-art.png" alt="장면 그림 보기"></td>
   </tr>
   <tr>
-    <td colspan="2"><b>로비</b><br>내 탁을 룰과 상태로 모아 봅니다. 초대 코드로 참가합니다.</td>
+    <td><b>원문 평면도 · 합성 지도</b><br>흰 바탕 평면도는 어두운 화면에 맞게 색을 바꾸고, 지도 명세는 SVG로 그려 토큰이 늘 맞는 자리에 섭니다.</td>
+    <td><b>장면 그림 · 캐릭터 얼굴</b><br>방 주인 키로 장면 배경과 캐릭터 얼굴을 그립니다. 지도의 토큰은 남긴 채 그림만 따로 볼 수 있습니다.</td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="docs/screens/lobby.png" alt="로비 화면"></td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>로비</b><br>참여 중인 탁을 룰과 상태로 모아 보고, 방장이 정한 로비 표지로 구분합니다. 초대 링크나 코드로 참가합니다.</td>
   </tr>
 </table>
+
+<sub>스크린샷은 직접 만든 예시 시나리오 「안개 낀 항구」와 가상 캐릭터로 찍었습니다.</sub>
+
+<br>
+
+## 지원 룰셋
+
+아래 룰셋의 판정 공식, 수치 계산, 시트 구조와 전용 다크 테마를 지원합니다.
+
+| | 룰셋 | 지원 범위 |
+| :---: | --- | --- |
+| <img src="docs/brand/coc7.webp" width="32" alt="CoC 7판"> | **Call of Cthulhu 7판** | 탐사자 시트, 백분율·보너스/페널티 판정, HP·MP·SAN·행운, 전투, 광기·부상 상태 |
+| <img src="docs/brand/dnd5e.webp" width="32" alt="D&D 5판"> | **D&D 5판 2024** <sub>(SRD 5.2)</sub> | 캐릭터 시트, 능력치·기술·내성·이점/불리 판정, HP, 전투, 상태 이상, 사망 내성 |
+| <img src="docs/brand/shinobigami.webp" width="32" alt="시노비가미"> | **시노비가미** | 시트, 2D6·특기표 거리 판정, 벨로시티 전투(비밀 플롯, 간격, 분야 대미지) |
+| <img src="docs/brand/insane.webp" width="32" alt="인세인"> | **인세인** | 시트, 2D6·특기표 판정, 생명력·정기, 비밀·광기 카드 흐름 |
+| <img src="docs/brand/paranoia.webp" width="32" alt="PARANOIA"> | **PARANOIA** <sub>(All New Shiny Edition)</sub> | 시트, NODE 판정·컴퓨터 주사위, 부상·목시·감시 단계·클론 |
+
+<br>
+
+## 주요 기능
+
+| 영역 | 설명 |
+| --- | --- |
+| **실시간 플레이** | AI 키퍼 또는 사람 키퍼 선택. 세션 일시정지, 전투 턴, 필수·비공개 판정, 3D 주사위, 배경 음악·효과음, 로비 대기 채팅 |
+| **시나리오 · 핸드아웃** | 장면·장소·NPC·플래그·핸드아웃 구성, 조건이 맞으면 자동으로 공개되는 핸드아웃(신문·편지·전보·단말), 방장이 정하는 로비 표지 |
+| **PDF 시나리오 정리** | 가지고 있는 시나리오 PDF·zip을 올리면 한국어 문서를 포함해 장면·지도·NPC·핸드아웃·키퍼 노트로 정리해 스포일러 없이 탁에 반영 |
+| **역할별 AI · 기억** | Master(진행), NPC(연기), 마스코트 AI 도우미, AI 플레이어가 서로 다른 권한과 기억·검색 범위를 사용해 비밀을 지킴 |
+| **다국어 · PWA** | 한국어와 English 전환 지원. PWA 앱 캐시로 브라우저와 모바일에서 빠르게 다시 열림 |
+| **후원 · 이용** | 서비스 운영은 페어리(국내 결제)·Ko-fi(해외 결제) 후원과 프로모션 코드로 유지되며, 로그인 기기·보안 기록 관리 제공 |
+
+<br>
 
 ## 버그 제보·제안
 
 [Issues](../../issues/new/choose)에 남겨 주세요. 이 게시판은 **누구나 볼 수 있습니다.**
 
-- API 키, 초대 코드, 비밀번호, 계정 ID를 올리지 마세요.
+- API 키, 초대 코드, 비밀번호, 계정 ID는 절대 올리지 마세요.
 - 시나리오·룰북 문장을 그대로 붙이지 마세요.
-- 탁에서 생긴 일이면 룰셋, 시각, 무엇을 눌렀는지, 화면에 뜬 오류 문구를 적어 주세요.
+- 탁에서 생긴 일이면 룰셋, 시각, 무엇을 눌렀는지, 화면에 뜬 오류 문구를 함께 적어 주세요.
+
+<br>
 
 ## 데스크톱 앱
 
-예전에 배포하던 Windows 호스트 앱은 더 배포하지 않습니다. 이미 설치한 앱은 그대로 쓸 수 있지만 업데이트는 없습니다. 사이트를 이용해 주세요.
+예전에 배포하던 Windows 호스트 앱은 더 배포하지 않습니다. 이미 설치한 앱은 그대로 쓸 수 있지만 업데이트는 없습니다. [gate-trpg.com](https://gate-trpg.com)을 이용해 주세요.
 
 ---
 
